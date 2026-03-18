@@ -1,10 +1,10 @@
 /* style.css */
 :root {
     --bg-color: #ffffff;
-    --navy-blue: #1A2351;
-    --orange: #E86A33;
-    --text-main: #333333;
-    --text-secondary: #666666;
+    --navy-blue: #244C73;
+    --orange: #F15A24;
+    --text-main: #244C73;
+    --text-secondary: #6D6E71;
     --soft-gray: #f9f9f9;
 }
 
@@ -18,7 +18,7 @@ body {
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
     background-color: var(--bg-color);
     background-image: 
-        radial-gradient(rgba(26, 35, 81, 0.05) 1.5px, transparent 1.5px);
+        radial-gradient(rgba(36, 76, 115, 0.05) 1.5px, transparent 1.5px);
     background-size: 40px 40px;
     color: var(--text-main);
     display: flex;
@@ -69,8 +69,8 @@ body {
     border-radius: 50%;
     z-index: -1;
     pointer-events: none;
-    border: 2px solid rgba(26, 35, 81, 0.2); /* Lebih tebal dan lebih terlihat */
-    box-shadow: 0 0 20px rgba(26, 35, 81, 0.05); /* Efek glow halus */
+    border: 2px solid rgba(36, 76, 115, 0.2); /* Lebih tebal dan lebih terlihat */
+    box-shadow: 0 0 20px rgba(36, 76, 115, 0.05); /* Efek glow halus */
 }
 
 .orn-1 {
@@ -86,7 +86,7 @@ body {
     position: absolute;
     width: 300px;
     height: 300px;
-    border: 2px solid rgba(232, 106, 51, 0.15); /* Orange lebih terlihat */
+    border: 2px solid rgba(241, 90, 36, 0.15); /* Orange lebih terlihat */
     border-radius: 50%;
     top: 50%;
     left: 50%;
@@ -98,8 +98,8 @@ body {
     height: 250px;
     bottom: 5%;
     right: 5%;
-    border-color: rgba(232, 106, 51, 0.25);
-    box-shadow: 0 0 30px rgba(232, 106, 51, 0.1);
+    border-color: rgba(241, 90, 36, 0.25);
+    box-shadow: 0 0 30px rgba(241, 90, 36, 0.1);
     animation: float 10s infinite ease-in-out reverse;
 }
 
@@ -152,7 +152,7 @@ body {
 }
 
 .logo-wrapper img {
-    max-width: 180px;
+    max-width: 280px;
     height: auto;
     /* Subtle float animation */
     animation: float 4s infinite ease-in-out;
@@ -249,8 +249,8 @@ p.tagline {
     display: flex;
     align-items: center;
     justify-content: center;
-    background: rgba(26, 35, 81, 0.05);
-    border: 1px solid rgba(26, 35, 81, 0.1);
+    background: rgba(36, 76, 115, 0.05);
+    border: 1px solid rgba(36, 76, 115, 0.1);
     border-radius: 12px;
     color: var(--navy-blue);
     font-size: 1.2rem;
